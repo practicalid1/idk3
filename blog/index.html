@@ -1,0 +1,94 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Insights | The Sugar Draft</title>
+    <meta name="description" content="Insights and journal articles from The Sugar Draft." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="../css/style.css" rel="stylesheet" />
+    <link href="../css/components.css" rel="stylesheet" />
+    <link href="../css/animations.css" rel="stylesheet" />
+  </head>
+  <body data-page="blog" data-base="/sugar-draft">
+    <div data-include="../partials/navbar.html"></div>
+
+    <main id="main">
+      <section class="page-hero bg-grid">
+        <div class="container-xxl">
+          <div class="row g-5 align-items-center">
+            <div class="col-lg-6">
+              <div class="hero-panel reveal">
+                <div class="eyebrow">Studio Insights</div>
+                <h1 class="display-hero">Research, discourse, and future-facing narratives.</h1>
+                <p class="lead-lg">Explore the Sugar Draft journal for architecture trends, sustainability research, and material innovation.</p>
+                <div class="d-flex flex-wrap gap-3 mt-4">
+                  <a class="lux-btn primary" data-href="/contact/index.html" href="#">Start a Conversation</a>
+                  <a class="lux-btn ghost" data-href="/portfolio/index.html" href="#">View Portfolio</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="hero-media image-placeholder reveal">Studio Journal</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-muted">
+        <div class="container-xxl">
+          <div class="row align-items-end mb-4">
+            <div class="col-lg-7">
+              <div class="eyebrow">Explore Categories</div>
+              <h2 class="section-title">Select a focus area and explore curated articles.</h2>
+            </div>
+          </div>
+          <div class="blog-filter" data-blog-filter>
+            <button class="filter-btn is-active" data-filter="all" type="button">All</button>
+            <button class="filter-btn" data-filter="architecture-trends" type="button">Architecture Trends</button>
+            <button class="filter-btn" data-filter="sustainable-design" type="button">Sustainable Design</button>
+            <button class="filter-btn" data-filter="material-innovation" type="button">Material Innovation</button>
+            <button class="filter-btn" data-filter="design-inspiration" type="button">Design Inspiration</button>
+            <button class="filter-btn" data-filter="future-cities" type="button">Future Cities</button>
+          </div>
+          <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mt-3">
+            <div class="portfolio-summary">Showing <span data-blog-count>0</span> Articles</div>
+            <div class="portfolio-summary" data-blog-summary>All insights</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container-xxl">
+          <div class="portfolio-grid" data-blog-grid></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container-xxl">
+          <div class="cta-panel reveal">
+            <div class="row align-items-center g-4">
+              <div class="col-lg-8">
+                <div class="eyebrow text-ivory-soft">Design Research</div>
+                <h2 class="section-title">Commission a research sprint with our studio lab.</h2>
+                <p class="text-ivory-soft">We publish bespoke insights for cultural, hospitality, and urban partners.</p>
+              </div>
+              <div class="col-lg-4 text-lg-end">
+                <a class="lux-btn ghost" data-href="/services/design-research/index.html" href="#">Explore Research</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div data-include="../partials/footer.html"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/blog.js"></script>
+  </body>
+</html>

@@ -1,0 +1,108 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Consultation Booking | The Sugar Draft</title>
+    <meta name="description" content="Book a consultation with The Sugar Draft." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="../css/style.css" rel="stylesheet" />
+    <link href="../css/components.css" rel="stylesheet" />
+    <link href="../css/animations.css" rel="stylesheet" />
+  </head>
+  <body data-base="/sugar-draft" data-client-page="booking">
+    <div data-include="../partials/navbar.html"></div>
+    <div data-include="../partials/client-nav.html"></div>
+
+    <main id="main">
+      <section class="section-sm">
+        <div class="container-xxl">
+          <div class="client-guard" data-auth-guard hidden>
+            Please log in to access client resources.
+          </div>
+        </div>
+      </section>
+
+      <section class="page-hero bg-grid">
+        <div class="container-xxl">
+          <div class="row g-5 align-items-center">
+            <div class="col-lg-6">
+              <div class="hero-panel reveal">
+                <div class="eyebrow">Consultation Booking</div>
+                <h1 class="display-hero">Schedule a private session with our principals.</h1>
+                <p class="lead-lg">Select preferred dates and times, and our team will confirm within 24 hours.</p>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="auth-card reveal">
+                <h2>Request a Consultation</h2>
+                <form class="mt-4" data-booking-form>
+                  <div class="mb-3">
+                    <label class="form-label">Name</label>
+                    <input class="form-control" name="name" type="text" required />
+                  </div>
+                  <div class="mb-3">
+                    <label class="form-label">Email</label>
+                    <input class="form-control" name="email" type="email" required />
+                  </div>
+                  <div class="mb-3">
+                    <label class="form-label">Project</label>
+                    <input class="form-control" name="project" type="text" placeholder="Project or initiative" required />
+                  </div>
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <label class="form-label">Date</label>
+                      <input class="form-control" name="date" type="date" required />
+                    </div>
+                    <div class="col-md-6">
+                      <label class="form-label">Time</label>
+                      <input class="form-control" name="time" type="time" required />
+                    </div>
+                  </div>
+                  <div class="mb-3 mt-3">
+                    <label class="form-label">Timezone</label>
+                    <select class="form-select" name="timezone">
+                      <option value="GMT">GMT</option>
+                      <option value="EST">EST</option>
+                      <option value="CET">CET</option>
+                      <option value="GST">GST</option>
+                      <option value="SGT">SGT</option>
+                    </select>
+                  </div>
+                  <div class="mb-3">
+                    <label class="form-label">Notes</label>
+                    <textarea class="form-control" name="notes" rows="3" placeholder="Share priorities or questions"></textarea>
+                  </div>
+                  <button class="lux-btn primary w-100" type="submit">Submit Request</button>
+                </form>
+                <div class="auth-message mt-3" data-booking-message></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container-xxl">
+          <div class="row align-items-end mb-4">
+            <div class="col-lg-7">
+              <div class="eyebrow">Upcoming Consultations</div>
+              <h2 class="section-title">Your scheduled sessions.</h2>
+            </div>
+          </div>
+          <div class="portfolio-grid" data-booking-list></div>
+        </div>
+      </section>
+    </main>
+
+    <div data-include="../partials/footer.html"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/dashboard.js"></script>
+    <script src="../js/booking.js"></script>
+  </body>
+</html>
